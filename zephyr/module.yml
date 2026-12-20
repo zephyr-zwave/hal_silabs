@@ -319,6 +319,16 @@ blobs:
     doc-url: https://github.com/SiliconLabsSoftware/sisdk-release
     size: 1668844
     fetcher: lfs
+  - path: simplicity_sdk/platform/radio/rail_lib/autogen/librail_release/librail_module_efr32xg23_gcc_release.a
+    sha256: fc99321cb3a67de059ab34d1827e3592f1565383286280393a8ec858e106c28f
+    type: lib
+    version: "2026.6.1"
+    license-path: LICENSES/Zlib.txt
+    url: https://artifacts.silabs.net/artifactory/api/lfs/gsdk
+    description: "Radio Abstraction Interface Library (RAIL) supporting EFR32 radio subsystem"
+    doc-url: https://github.com/SiliconLabsSoftware/sisdk-release
+    size: 1567688
+    fetcher: lfs
   - path: simplicity_sdk/platform/radio/rail_lib/autogen/librail_release/librail_module_efr32xg24_gcc_release.a
     sha256: df84a355b6cffa25a771e83170b2ec4ae984d081381ec15ec2e82caf88f57ed5
     type: lib
@@ -371,6 +381,16 @@ blobs:
     fetcher: lfs
 
   # librail_config for simplicity_sdk (series 2)
+  - path: simplicity_sdk/platform/radio/rail_lib/autogen/librail_release/librail_config_zgm230sb27hgn_gcc.a
+    sha256: b1ceb5bdf9c497cc0c67771c4deb1823253ed5ee6b3e8288917ed12bc5f6df22
+    type: lib
+    version: "2026.6.1"
+    license-path: LICENSES/Zlib.txt
+    url: "https://artifacts.silabs.net/artifactory/api/lfs/gsdk"
+    description: "Radio Abstraction Interface Library (RAIL) module configuration"
+    doc-url: https://github.com/SiliconLabsSoftware/sisdk-release
+    size: 92164
+    fetcher: lfs
   - path: simplicity_sdk/platform/radio/rail_lib/autogen/librail_release/librail_config_bgm240pa22vna_gcc.a
     sha256: e63ce350b7ad7805a146ddd85bab01424ff23072041fea54b5e9c286d7906c51
     type: lib
